@@ -1,0 +1,101 @@
+
+/* Executive Committee page */
+
+.executive-section {
+    margin: 50px 0;
+}
+
+.executive-section h2 {
+    font-size: 26px;
+    font-weight: 600;
+    color: #243b53;
+    margin-bottom: 25px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #b69a65;
+}
+
+/* People grid */
+.executive-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 100%;
+}
+
+/* Individual person card */
+.executive-card {
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+    border-radius: 10px;
+    padding: 18px 14px;
+    text-align: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.executive-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+/* Portrait */
+.executive-card img {
+    width: 145px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
+
+/* Name */
+.executive-card h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    color: #243b53;
+    margin: 0 0 7px;
+}
+
+/* Position */
+.executive-card p {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #777777;
+    margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+    .executive-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .executive-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .executive-card {
+        padding: 12px 8px;
+    }
+
+    .executive-card img {
+        width: 100%;
+        height: 135px;
+    }
+
+    .executive-card h3 {
+        font-size: 14px;
+    }
+
+    .executive-card p {
+        font-size: 12px;
+    }
+
+    .executive-section h2 {
+        font-size: 22px;
+    }
+}
