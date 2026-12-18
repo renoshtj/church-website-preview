@@ -1,15 +1,255 @@
 /* Dedicated Our Journey page */
-.journey-hero{position:relative;min-height:440px;padding:95px 9%;display:flex;align-items:center;background:linear-gradient(90deg,rgba(13,34,54,.93),rgba(13,34,54,.48)),url('images/church-front.jpeg') center 48%/cover;color:#fff}
-.journey-hero-shade{position:absolute;inset:0;background:linear-gradient(0deg,rgba(12,29,45,.25),transparent)}
-.journey-hero-content{position:relative;z-index:1;max-width:760px}.journey-hero h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(42px,5.2vw,68px);font-weight:500;line-height:1.08;margin:18px 0}.journey-hero h1 em{color:#d7b979;font-weight:500}.journey-hero-content>p:not(.eyebrow){max-width:590px;color:#e0e6eb;font-size:15px;line-height:1.8;margin:0 0 25px}
-.journey-intro{max-width:900px;margin:0 auto;padding:85px 7% 50px;text-align:center}.journey-intro h2,.milestone-section h2,.vicars-section h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4vw,48px);line-height:1.15;font-weight:500;color:#19334d;margin:12px 0 22px}.journey-intro h2 em,.milestone-section h2 em,.vicars-section h2 em{color:#a78045}.journey-intro>p:last-child{font-size:15px;line-height:1.95;color:#667580;text-align:left}
-.journey-story{max-width:1050px;margin:0 auto;padding:15px 7% 75px}.story-block{display:grid;grid-template-columns:70px 1fr;gap:28px;padding:40px 0;border-top:1px solid #e6e5df}.story-number{font-family:"Playfair Display",serif;font-size:36px;color:#b18a4d}.story-block .eyebrow{margin:4px 0 12px}.story-block h2{font-family:"Playfair Display",serif;font-size:30px;line-height:1.2;font-weight:500;color:#19334d;margin:0 0 17px}.story-block p:not(.eyebrow){font-size:14px;line-height:1.9;color:#697782;margin:0 0 14px}.milestone-section{background:#f5f4ef;padding:75px 9%;text-align:center}.milestone-grid{max-width:1050px;margin:38px auto 0;display:grid;grid-template-columns:repeat(4,1fr);gap:15px;text-align:left}.milestone-grid>div{background:#fff;border:1px solid #e8e6df;padding:25px;min-height:135px}.milestone-grid strong{display:block;font-family:"Playfair Display",serif;font-size:34px;color:#a78045;font-weight:500}.milestone-grid span{display:block;font-size:12px;line-height:1.6;color:#64727d;margin-top:8px}.vicars-section{max-width:1000px;margin:0 auto;padding:80px 7%;text-align:center}.vicars-intro{font-size:14px;color:#75818b;line-height:1.8;max-width:650px;margin:0 auto 30px}.vicar-list{display:grid;grid-template-columns:1fr 1fr;gap:0 35px;text-align:left;border-top:1px solid #e8e6df}.vicar-list>div{display:flex;justify-content:space-between;gap:15px;padding:17px 0;border-bottom:1px solid #e8e6df}.vicar-list b{font-family:"Playfair Display",serif;font-size:15px;font-weight:500;color:#19334d}.vicar-list span{font-size:11px;color:#8a9298;text-align:right;white-space:nowrap}.assistant-note{font-size:12px;line-height:1.8;color:#7a858d;text-align:left;margin-top:25px}.journey-thanks{background:#18334e;color:#fff;padding:75px 9%;text-align:center}.journey-thanks h2{font-family:"Playfair Display",serif;font-size:clamp(34px,4vw,48px);font-weight:500;margin:12px 0}.journey-thanks>p:not(.eyebrow){max-width:760px;margin:0 auto 25px;color:#cbd4dc;font-size:14px;line-height:1.9}
-.main-nav a.active{color:#a78045}
+.journey-hero {
+    position: relative;
+    min-height: 440px;
+    padding: 95px 9%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(90deg, rgba(13, 34, 54, .93), rgba(13, 34, 54, .48)), url('images/church-front.jpeg') center 48%/cover;
+    color: #fff
+}
+
+.journey-hero-shade {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(12, 29, 45, .25), transparent)
+}
+
+.journey-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 760px
+}
+
+.journey-hero h1 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(42px, 5.2vw, 68px);
+    font-weight: 500;
+    line-height: 1.08;
+    margin: 18px 0
+}
+
+.journey-hero h1 em {
+    color: #d7b979;
+    font-weight: 500
+}
+
+.journey-hero-content>p:not(.eyebrow) {
+    max-width: 590px;
+    color: #e0e6eb;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0 0 25px
+}
+
+.journey-intro {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 85px 7% 50px;
+    text-align: center
+}
+
+.journey-intro h2,
+.milestone-section h2,
+.vicars-section h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.15;
+    font-weight: 500;
+    color: #19334d;
+    margin: 12px 0 22px
+}
+.journey-intro h2 em,
+.milestone-section h2 em,
+.vicars-section h2 em {
+    color: #a78045
+}
+.associate-vicars-section h2 {
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.15;
+    font-weight: 500;
+    color: #19334d;
+    margin: 12px 0 22px
+}
+.associate-vicars-section h2 em {
+    color: #a78045
+}
+.journey-intro>p:last-child {
+    font-size: 15px;
+    line-height: 1.95;
+    color: #667580;
+    text-align: left
+}
+
+.journey-story {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 15px 7% 75px
+}
+
+.story-block {
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 28px;
+    padding: 40px 0;
+    border-top: 1px solid #e6e5df
+}
+
+.story-number {
+    font-family: "Playfair Display", serif;
+    font-size: 36px;
+    color: #b18a4d
+}
+
+.story-block .eyebrow {
+    margin: 4px 0 12px
+}
+
+.story-block h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 30px;
+    line-height: 1.2;
+    font-weight: 500;
+    color: #19334d;
+    margin: 0 0 17px
+}
+
+.story-block p:not(.eyebrow) {
+    font-size: 14px;
+    line-height: 1.9;
+    color: #697782;
+    margin: 0 0 14px
+}
+
+.milestone-section {
+    background: #f5f4ef;
+    padding: 75px 9%;
+    text-align: center
+}
+
+.milestone-grid {
+    max-width: 1050px;
+    margin: 38px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    text-align: left
+}
+
+.milestone-grid>div {
+    background: #fff;
+    border: 1px solid #e8e6df;
+    padding: 25px;
+    min-height: 135px
+}
+
+.milestone-grid strong {
+    display: block;
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    color: #a78045;
+    font-weight: 500
+}
+
+.milestone-grid span {
+    display: block;
+    font-size: 12px;
+    line-height: 1.6;
+    color: #64727d;
+    margin-top: 8px
+}
+
+.vicars-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 80px 7%;
+    text-align: center
+}
+.associate-vicars-section {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 5%;
+    text-align: center
+}
+.vicars-intro {
+    font-size: 14px;
+    color: #75818b;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto 30px
+}
+
+.vicar-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 35px;
+    text-align: left;
+    border-top: 1px solid #e8e6df
+}
+
+.vicar-list>div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #e8e6df
+}
+
+.vicar-list b {
+    font-family: "Playfair Display", serif;
+    font-size: 15px;
+    font-weight: 500;
+    color: #19334d
+}
+
+.vicar-list span {
+    font-size: 11px;
+    color: #8a9298;
+    text-align: right;
+    white-space: nowrap
+}
+
+.assistant-note {
+    font-size: 12px;
+    line-height: 1.8;
+    color: #7a858d;
+    text-align: left;
+    margin-top: 25px
+}
+
+.journey-thanks {
+    background: #18334e;
+    color: #fff;
+    padding: 75px 9%;
+    text-align: center
+}
+
+.journey-thanks h2 {
+    font-family: "Playfair Display", serif;
+    font-size: clamp(34px, 4vw, 48px);
+    font-weight: 500;
+    margin: 12px 0
+}
+
+.journey-thanks>p:not(.eyebrow) {
+    max-width: 760px;
+    margin: 0 auto 25px;
+    color: #cbd4dc;
+    font-size: 14px;
+    line-height: 1.9
+}
+
+.main-nav a.active {
+    color: #a78045
+}
+
 .journey-copy p {
     text-align: justify;
     text-justify: inter-word;
     line-height: 1.7;
 }
+
 /* Vicar profile layout */
 .vicar-entry {
     display: flex;
@@ -52,8 +292,83 @@
         height: 95px;
     }
 }
-@media(max-width:760px){.journey-hero{min-height:390px;padding:70px 7%}.journey-hero h1{font-size:43px}.journey-intro{padding:60px 7% 30px}.journey-story{padding:10px 7% 55px}.story-block{grid-template-columns:38px 1fr;gap:13px;padding:30px 0}.story-number{font-size:25px}.story-block h2{font-size:25px}.story-block p:not(.eyebrow){font-size:13px}.milestone-section{padding:60px 7%}.milestone-grid{grid-template-columns:1fr 1fr;gap:10px}.milestone-grid>div{padding:18px}.vicar-list{grid-template-columns:1fr}.vicars-section{padding:60px 7%}.journey-thanks{padding:60px 7%}}
-@media(max-width:390px){.vicar-list>div{display:block}.vicar-list span{display:block;text-align:left;margin-top:5px}}
+
+@media(max-width:760px) {
+    .journey-hero {
+        min-height: 390px;
+        padding: 70px 7%
+    }
+
+    .journey-hero h1 {
+        font-size: 43px
+    }
+
+    .journey-intro {
+        padding: 60px 7% 30px
+    }
+
+    .journey-story {
+        padding: 10px 7% 55px
+    }
+
+    .story-block {
+        grid-template-columns: 38px 1fr;
+        gap: 13px;
+        padding: 30px 0
+    }
+
+    .story-number {
+        font-size: 25px
+    }
+
+    .story-block h2 {
+        font-size: 25px
+    }
+
+    .story-block p:not(.eyebrow) {
+        font-size: 13px
+    }
+
+    .milestone-section {
+        padding: 60px 7%
+    }
+
+    .milestone-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px
+    }
+
+    .milestone-grid>div {
+        padding: 18px
+    }
+
+    .vicar-list {
+        grid-template-columns: 1fr
+    }
+
+    .vicars-section {
+        padding: 60px 7%
+    }
+    .associate-vicars-section {
+        padding: 30px 4%
+    }
+    .journey-thanks {
+        padding: 60px 7%
+    }
+}
+
+@media(max-width:390px) {
+    .vicar-list>div {
+        display: block
+    }
+
+    .vicar-list span {
+        display: block;
+        text-align: left;
+        margin-top: 5px
+    }
+}
+
 @media (max-width: 768px) {
     .journey-copy p {
         text-align: left;
